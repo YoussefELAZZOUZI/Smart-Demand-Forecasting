@@ -1,0 +1,4 @@
+Product_ID,Reorder_Point,Safety_Stock,Current_Stock,Incoming_Orders,Inventory_Position,Replenishment_Quantity
+1,73,16,50,0,50,23
+2,244,30,260,0,260,0
+3,54,8,35,10,45,9
